@@ -67,7 +67,16 @@ This project focuses on answering five key business questions:
 - **Argentina** followed with a 36-year gap (1986–2022).
 - **Brazil** and **Germany** each recorded a 24-year gap.
 - **France** recorded a 20-year gap (1998–2018).
+  
+![Stadium Matches](images/Stadium_Matches.png)
 
+![Top Winning Teams](images/Topwinningteam.png)
+
+![Final Appearances](images/Final_Apperances.png)
+
+![Highest Team Titles](images/highestTeam_title.png)
+
+![Longest Gap](images/LongestGap.png)
 ![Top Winning Teams](images/Topwinningteam.png)
 
 ![Final Appearances](images/Final_Apperances.png)

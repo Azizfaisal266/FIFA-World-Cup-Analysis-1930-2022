@@ -74,7 +74,7 @@ This project focuses on answering five key business questions:
 
 ![Final Appearances](images/Final_Apperances.png)
 
-![Longest Gap](images/Longest_Gap.png)
+![Longest Gap](images/LongestGap.png)
 
 These findings highlight how championship success has varied across different generations of national teams.
 

@@ -35,6 +35,8 @@ This project focuses on answering five key business questions:
 - France and Uruguay have each won 2 titles.
 - England and Spain have each won 1 title.
 
+  
+
 ### 2. Stadium Analysis
 
 - **Estadio Azteca (Mexico)** ranked first, hosting 19 World Cup matches.

@@ -44,15 +44,12 @@ This project focuses on answering five key business questions:
 - **Olympiastadion (Germany)** and **Estadio Jalisco (Mexico)** each hosted 14 matches.
 - Mexico and Germany each had 3 stadiums among the top 10 most-used venues.
 - **Estadio Centenario (Uruguay)** recorded the highest average goals per match among the top 10 stadiums, with 4.4 goals.
-  ![Stadium_Matches](images/Stadium_Matches.png)
 
 ### 3. Team Match Wins
 
 - Analyzed the teams with the most match victories throughout FIFA World Cup history.
 - Compared team performance based on total match wins.
 - Identified the most successful national teams in terms of match victories.
-
-  ![Topwinningteams](images/Topwinningteam.png)
 
 ### 4. FIFA World Cup Final Appearances
 
@@ -62,7 +59,7 @@ This project focuses on answering five key business questions:
 - **The Netherlands** reached the final 3 times.
 - Other teams included Czechoslovakia, Hungary, Uruguay, England, Spain, Sweden, and Croatia.
 
-  ![Final_Apperances](images/Final_Apperances.png)
+
 
 ### 5. Longest Gap Between FIFA World Cup Titles
 
@@ -71,7 +68,13 @@ This project focuses on answering five key business questions:
 - **Brazil** and **Germany** each recorded a 24-year gap.
 - **France** recorded a 20-year gap (1998–2018).
 
-  ![Longest_gap](images/Longest_Gap.png)
+  ![Stadium Matches](images/Stadium_Matches.png)
+
+![Top Winning Teams](images/Topwinningteam.png)
+
+![Final Appearances](images/Final_Apperances.png)
+
+![Longest Gap](images/Longest_Gap.png)
 
 These findings highlight how championship success has varied across different generations of national teams.
 
@@ -83,6 +86,3 @@ This analysis provides a historical overview of FIFA World Cup performance from 
 
 By exploring championship records, stadium statistics, match victories, final appearances, and title gaps, the project demonstrates how historical football data can be transformed into meaningful insights through Python and data visualization.
 
-## 👤 Author
-
-**Your Name**

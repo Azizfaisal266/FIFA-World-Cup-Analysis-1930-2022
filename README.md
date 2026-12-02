@@ -51,6 +51,8 @@ This project focuses on answering five key business questions:
 - Compared team performance based on total match wins.
 - Identified the most successful national teams in terms of match victories.
 
+  ![FIFA World Cup Analysis](images/Topwinningteam.png)
+
 ### 4. FIFA World Cup Final Appearances
 
 - **Germany** recorded the highest number of final appearances, reaching the final 8 times.
@@ -59,6 +61,8 @@ This project focuses on answering five key business questions:
 - **The Netherlands** reached the final 3 times.
 - Other teams included Czechoslovakia, Hungary, Uruguay, England, Spain, Sweden, and Croatia.
 
+  ![FIFA World Cup Analysis](images/Final_Apperances.png)
+
 ### 5. Longest Gap Between FIFA World Cup Titles
 
 - **Italy** recorded the longest gap between consecutive World Cup titles, with 44 years (1938–1982).
@@ -66,10 +70,11 @@ This project focuses on answering five key business questions:
 - **Brazil** and **Germany** each recorded a 24-year gap.
 - **France** recorded a 20-year gap (1998–2018).
 
+  ![FIFA World Cup Analysis](images/LongestGap.png)
+
 These findings highlight how championship success has varied across different generations of national teams.
 
 ## 📊 Visualizations
-
 
 ## 💡 Conclusion
 
